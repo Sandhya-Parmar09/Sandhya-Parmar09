@@ -1,23 +1,25 @@
 ## Hi, I'm Sandhya
 
-I'm a Computer Science student at Shri Ramswaroop Memorial University, Lucknow, graduating in 2028.
-Lately I've been building LLM agents and spending as much time checking their output as writing them.
-In 2026 I interned at GOQii as a software developer, working on a school wellness platform in TypeScript.
+I like building software end to end: backends, web apps, and tools that use machine learning.
 
-I'm looking for ML/AI and software engineering internships.
+### Software projects
 
-### Things I've built
-
-- [campaign-budget-agent](https://github.com/Sandhya-Parmar09/campaign-budget-agent): an agent that plans how to spend an ad budget. The code enforces every spending rule and the model only handles the judgement calls. I also wrote an evaluator for it, which passed 495 of 500 test requests with 5 warnings and no failures.
-- [PayAgent](https://github.com/Sandhya-Parmar09/PayAgent): you type "invoice sam@acme.com $400 for design work" and it creates the PayPal invoice. It asks before sending anything. There's a [live demo](https://payagent-m37p.onrender.com) on the PayPal sandbox.
-- [SimCLR on STL-10](https://github.com/ShubhamKang/SimCLR-Deep-Learning): a team reproduction of the SimCLR paper in PyTorch. My part was the supervised baselines, the linear-probe and fine-tune evaluation, and four of the augmentation ablations.
-- [greenformula-ai](https://github.com/Sandhya-Parmar09/greenformula-ai): predicts whether a chemical is biodegradable from its structure. ROC-AUC is 0.93 in cross-validation and 0.82 on molecule types the model has not seen.
-- [Sahi-naap](https://github.com/Sandhya-Parmar09/Sahi-naap): a browser app that uses the camera to check you are sitting correctly while taking a blood-pressure reading at home. [Try it](https://sandhya-parmar09.github.io/Sahi-naap/).
+- [CALC-Scripting_Engine](https://github.com/trivedhchalla/CALC-Scripting_Engine): a small scripting language written in Java with two teammates. I wrote the parser: recursive descent, operator precedence, nested blocks, and syntax errors with line numbers.
 - [myers-diff-algorithm](https://github.com/Sandhya-Parmar09/myers-diff-algorithm): the Myers diff algorithm in plain Python, for lines and for characters.
+- [SplitMate](https://github.com/Sandhya-Parmar09/SplitMate): an expense-sharing app for trips. Express and MongoDB backend with JWT login, React frontend. It keeps a balance matrix per trip to work out who owes whom. [Live](https://split-mate-zeta.vercel.app/)
+- [MakeVideo AI Pro](https://github.com/Sandhya-Parmar09/MakeVideo-AI-Pro-WhatsApp-Text-to-Video-Generator-Bot): a WhatsApp bot that turns a text message into a video. Each request is a job in PostgreSQL, and a webhook finishes it when the video is ready.
+- [Sahi-naap](https://github.com/Sandhya-Parmar09/Sahi-naap): a browser app that uses the camera to check you are sitting correctly while taking a blood-pressure reading at home. [Try it](https://sandhya-parmar09.github.io/Sahi-naap/)
+
+### AI and machine learning projects
+
+- [PayAgent](https://github.com/Sandhya-Parmar09/PayAgent): you type "invoice sam@acme.com $400 for design work" and it creates the PayPal invoice. It asks before sending anything. [Live demo](https://payagent-m37p.onrender.com) on the PayPal sandbox.
+- [campaign-budget-agent](https://github.com/Sandhya-Parmar09/campaign-budget-agent): an agent that plans how to spend an ad budget. The code enforces every spending rule and the model only handles the judgement calls. Its evaluator passed 495 of 500 test requests with 5 warnings and no failures.
+- [SimCLR on STL-10](https://github.com/Sandhya-Parmar09/SimCLR-Deep-Learning): a team reproduction of the SimCLR paper in PyTorch. My part was the supervised baselines, the linear-probe and fine-tune evaluation, and four of the augmentation ablations.
+- [greenformula-ai](https://github.com/Sandhya-Parmar09/greenformula-ai): predicts whether a chemical is biodegradable from its structure. ROC-AUC is 0.93 in cross-validation and 0.82 on molecule types the model has not seen.
 
 ### What I work with
 
-Python, TypeScript, JavaScript, Java and SQL. PyTorch and scikit-learn for models, the Gemini API for agents, and React, Next.js, NestJS and PostgreSQL for web work.
+Java, Python, TypeScript, JavaScript and SQL. Node.js, Express, NestJS, React and Next.js for web work, with PostgreSQL and MongoDB. PyTorch, scikit-learn and the Gemini API for the ML side.
 
 ### Reach me
 
