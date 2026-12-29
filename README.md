@@ -12,6 +12,7 @@ I like building software end to end: backends, web apps, and tools that use mach
 
 ### AI and machine learning projects
 
+- [vivaroom](https://github.com/Sandhya-Parmar09/vivaroom): practise a viva on your own notes. It asks questions, marks your answers against the source pages and brings weak topics back later. Search mixes BM25 with embeddings, and the exam runs as a LangGraph graph. [Try it](https://vivaroom.onrender.com)
 - [PayAgent](https://github.com/Sandhya-Parmar09/PayAgent): you type "invoice sam@acme.com $400 for design work" and it creates the PayPal invoice. It asks before sending anything. [Live demo](https://payagent-m37p.onrender.com) on the PayPal sandbox.
 - [campaign-budget-agent](https://github.com/Sandhya-Parmar09/campaign-budget-agent): an agent that plans how to spend an ad budget. The code enforces every spending rule and the model only handles the judgement calls. Its evaluator passed 495 of 500 test requests with 5 warnings and no failures.
 - [SimCLR on STL-10](https://github.com/Sandhya-Parmar09/SimCLR-Deep-Learning): a team reproduction of the SimCLR paper in PyTorch. My part was the supervised baselines, the linear-probe and fine-tune evaluation, and four of the augmentation ablations.
@@ -19,7 +20,7 @@ I like building software end to end: backends, web apps, and tools that use mach
 
 ### What I work with
 
-Java, Python, TypeScript, JavaScript and SQL. Node.js, Express, NestJS, React and Next.js for web work, with PostgreSQL and MongoDB. PyTorch, scikit-learn and the Gemini API for the ML side.
+Java, Python, TypeScript, JavaScript and SQL. Node.js, Express, NestJS, FastAPI, React and Next.js for web work, with PostgreSQL and MongoDB. PyTorch, scikit-learn, LangGraph and the Gemini API for the ML side.
 
 ### Reach me
 
